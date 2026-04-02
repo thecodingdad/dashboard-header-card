@@ -5,6 +5,10 @@ A sticky header card for Home Assistant dashboards with dynamic greeting, weathe
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
 [![GitHub Release](https://img.shields.io/github/v/release/thecodingdad/dashboard-header-card)](https://github.com/thecodingdad/dashboard-header-card/releases)
 
+## Screenshot
+
+![Dashboard Header Card](screenshots/screenshot.png)
+
 ## Features
 
 - Dynamic time-based greeting (Jinja2 template support)
@@ -14,11 +18,12 @@ A sticky header card for Home Assistant dashboards with dynamic greeting, weathe
 - Responsive layout with floating/full-width modes
 - Sidebar integration and mobile landscape scroll behavior
 - Automatic HA header height detection
+- Kiosk-mode aware
 - EN/DE multilanguage support
 
 ## Prerequisites
 
-- Home Assistant 2024.1.0 or newer
+- Home Assistant 2026.3.0 or newer
 - HACS (recommended for installation)
 
 ## Installation
