@@ -1,0 +1,6 @@
+{
+  "name": "Dashboard Header Card",
+  "render_readme": true,
+  "filename": "dashboard-header-card.js",
+  "homeassistant": "2024.1.0"
+}
