@@ -12,14 +12,15 @@ A sticky header card for Home Assistant dashboards with dynamic greeting, weathe
 ## Features
 
 - Dynamic time-based greeting (Jinja2 template support)
-- Subtitle with person status detection
+- Subtitle with person status detection (Jinja2 template support)
 - Weather entity display with condition icons
 - Customizable badge row (flexible wrapping/scrolling)
 - Responsive layout with floating/full-width modes
 - Sidebar integration and mobile landscape scroll behavior
-- Automatic HA header height detection
-- Kiosk-mode aware
+- Automatic HA header height detection (Kiosk-mode aware)
+- Full UI configuration (no exclusive YAML features)
 - EN/DE multilanguage support
+- Tip: use my [mirror-card](https://github.com/thecodingdad/mirror-card) to show the header on each view
 
 ## Prerequisites
 
